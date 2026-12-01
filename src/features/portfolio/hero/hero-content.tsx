@@ -3,7 +3,7 @@ import Image from "next/image"
 
 export function HeroContent() {
   return (
-    <div className="relative flex justify-center md:items-center items-end xl:gap-36 lg:gap-16 md:gap-5 h-dvh font-quicksand text-gray-950 overflow-hidden">
+    <div className="relative flex justify-center md:items-center items-end xl:gap-36 lg:gap-16 md:gap-5 h-svh font-quicksand text-gray-950 overflow-hidden">
       <div className="z-10 lg:basis-md md:basis-100 md:px-0 sm:pb-30 pb-14 px-2.5 bg-white/70 backdrop-blur-xs">
         <p className="w-fit mb-7 pt-7 text-gray-950 font-black italic underline">
           Selamat Datang
@@ -29,13 +29,13 @@ export function HeroContent() {
           </a>
         </div>
       </div>
-      <div className="md:static absolute md:translate-y-0 top-15 md:basis-xs md:w-auto w-full">
+      <div className="md:static absolute md:translate-y-0 top-0 md:basis-xs md:w-auto w-full">
         <div className="md:w-80 w-full">
           <figure className="relative md:h-96 h-136 md:border md:rounded-xs md:shadow-solid-sm overflow-hidden">
             <Image
+              fill
               src="https://amowvrssevrsklcnlvrm.supabase.co/storage/v1/object/public/portfolio%20tumbnail/photo_hero_section.webp"
               alt="HTML Code"
-              fill={true}
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               loading="eager"
               className="p-px md:rounded-xs rounded-sm brightness-200"
