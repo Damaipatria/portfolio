@@ -9,47 +9,47 @@ import userEvent from "@testing-library/user-event";
 const user = userEvent.setup();
 
 // Data tiruan untuk menghindari rendering data asli dalam pengujian ProjectContent.
-vi.mock('@/lib/data/projects-data', async () => {
-  const { projects } = await import('@/lib/test/fixtures/project.fixture');
+vi.mock("@/lib/data/projects-data", async () => {
+  const { projects } = await import("@/lib/test/fixtures/project.fixture");
   return {
-    projectsData: projects
-  }
+    projectsData: projects,
+  };
 });
 
 // Komponen ProjectCard tiruan untuk menghindari rendering komponen yang kompleks dalam pengujian ProjectContent.
-vi.mock('./project-card', () => {
+vi.mock("./project-card", () => {
   return {
     ProjectCard: ({ onOpenModal }: Pick<ProjectCardProps, "onOpenModal">) => (
       <div data-testid="project-card">
-        <button
-          onClick={() => onOpenModal(projects[0])}
-        >
-          Open Dialog
-        </button>
+        <button onClick={() => onOpenModal(projects[0])}>Open Dialog</button>
       </div>
-    )
-  }
+    ),
+  };
 });
 
 // Komponen ProjectDetailDialog tiruan untuk menghindari rendering komponen yang kompleks dalam pengujian ProjectContent.
-vi.mock('./project-detail-dialog', () => {
+vi.mock("./project-detail-dialog", () => {
   return {
     ProjectDetailDialog: ({ open }: Pick<ProjectDetailDialogProps, "open">) => (
       <div data-testid="project-detail-dialog">
         <h1>Project Detail Dialog</h1>
         <p>{open ? "Dialog is shown" : "Dialog is hidden"}</p>
       </div>
-    )
-  }
-})
+    ),
+  };
+});
 
 describe("ProjectContent", () => {
   test("should render project content correctly", () => {
     render(<ProjectContent />);
 
     expect(screen.getByText("Portfolio")).toBeInTheDocument();
-    expect(screen.getByText("Berikut beberapa proyek yang telah saya kerjakan.")).toBeInTheDocument();
-    expect(screen.getAllByTestId("project-card").length).toEqual(projects.length);
+    expect(
+      screen.getByText("Berikut beberapa proyek yang telah saya kerjakan."),
+    ).toBeInTheDocument();
+    expect(screen.getAllByTestId("project-card").length).toEqual(
+      projects.length,
+    );
   });
 
   test("should show project detail dialog after clicking project card button", async () => {

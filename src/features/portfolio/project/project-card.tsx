@@ -4,6 +4,7 @@ import { Project } from "./types";
 import { ProjectTechTag } from "./project-tech-tag";
 import { ExternalLink, Eye } from "lucide-react";
 import { ProjectSkeleton } from "./project-skeleton";
+import Image from "next/image";
 
 export interface ProjectCardProps {
   data: Project;
@@ -16,8 +17,15 @@ export function ProjectCard({ data, onOpenModal }: ProjectCardProps) {
       <div className="relative h-56 overflow-hidden">
         {!data?.confidential ? (
           <>
-            <figure>
-              <img src={data?.image} alt={data?.title} className="w-full h-full object-cover object-top transition-all duration-400 group-hover:scale-105" />
+            <figure className="relative w-full h-64">
+              <Image 
+                fill
+                src={data?.image} 
+                alt={data?.title} 
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                loading="eager"
+                className="w-full h-full object-cover object-top transition-all duration-400 group-hover:scale-105" 
+              />
             </figure>
             <div className="lg:block hidden absolute inset-0 bg-black/60  opacity-0 group-hover:opacity-100 transition-opacity duration-400">
               <div className="flex items-center justify-center h-full">
