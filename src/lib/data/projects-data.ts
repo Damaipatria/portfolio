@@ -1,26 +1,21 @@
-import { Projects } from "@/features/portfolio/project/types";
+import { Project } from "@/features/portfolio/project/types";
 
-export const projectsData: Projects[] = [
+export const projectsData: Project[] = [
   {
     id: 1,
     title: "Website Logistik dan Pengadaan Rumah Sakit",
     company: "RS. Panti Rapih",
     role: "Front-End Website Developer",
     description:
-      "Sistem manajemen pengadaan dan logistik rumah sakit untuk mendukung operasional internal.",
-    technologies: [
-      "React JS",
-      "Bootstrap",
-      "TanStack Query",
-      "REST API"
-    ],
+      "Sistem manajemen pengadaan dan logistik rumah sakit untuk mendukung operasional seluruh unit internal.",
+    technologies: ["React JS", "Bootstrap", "TanStack Query", "REST API"],
     category: "Healthcare",
-    image: "/images/projects/procurement-logistics.webp",
+    image: "",
     status: "Production",
     featured: true,
     confidential: true,
     contribution: [
-      "Mengembangkan fitur pengajuan pengadaan yang memungkinkan proses persetujuan langsung ke direksi secara digital.",
+      "Mengembangkan fitur pengajuan pengadaan dengan alur persetujuan bertingkat: kepala unit, tim pengadaan (dengan hingga 3 pembanding vendor dan harga), akuntansi, direksi, hingga yayasan.",
       "Mendesain ulang navigasi sidebar guna meningkatkan kemudahan akses terhadap fitur-fitur utama aplikasi.",
       "Berpartisipasi dalam pengembangan dan pemeliharaan berbagai modul pada sistem Pengadaan & Logistik rumah sakit.",
     ],
@@ -29,8 +24,8 @@ export const projectsData: Projects[] = [
       "Integrasi REST API",
       "UI/UX Desain",
       "Pemeliharaan Sistem",
-      "Pengujian & Debugging"
-    ]
+      "Pengujian & Debugging",
+    ],
   },
   {
     id: 2,
@@ -38,35 +33,82 @@ export const projectsData: Projects[] = [
     company: "RS. Panti Rapih",
     role: "Front-End Website Developer",
     description:
-      "Sistem manajemen kamar rawat inap bertujuan untuk memudahkan akses informasi kamar rawat inap pada pasien maupun keluarga pasien.",
+      "Sistem informasi kamar rawat inap yang menggantikan katalog kertas, terdiri dari panel admin dan website publik untuk memudahkan pasien maupun keluarga pasien mengakses informasi kamar.",
     technologies: [
       "React JS",
       "Tailwind CSS",
       "TanStack Query",
       "Axios",
-      "REST API"
+      "REST API",
     ],
     category: "Healthcare",
-    image: "https://amowvrssevrsklcnlvrm.supabase.co/storage/v1/object/public/portfolio%20tumbnail/ss_infomasi%20kamar%20ranap.webp",
+    image:
+      "https://amowvrssevrsklcnlvrm.supabase.co/storage/v1/object/public/portfolio%20tumbnail/ss_infomasi%20kamar%20ranap.webp",
     status: "Production",
     featured: true,
     confidential: false,
     demoUrl: "https://pantirapih.id:1042/",
     contribution: [
-      "Membangun website Informasi Kamar Rawat Inap untuk menyediakan informasi kamar bagi pasien dan keluarga pasien.",
-      "Mendesain dan mengimplementasikan UI dengan fokus pada kemudahan penggunaan dan aksesibilitas informasi.",
-      "Mengoptimalkan aset gambar dan video untuk meningkatkan performa dan kecepatan akses website.",
-      "mengimplementasikan autentikasi berbasis JWT guna meningkatkan keamanan akses pada panel administrasi.",
-      "Mengembangkan komponen reusable yang mempercepat pengembangan dan menjaga konsistensi antarmuka aplikasi."
+      "Membangun dua aplikasi: panel admin untuk mengelola data kamar dan website publik yang dapat diakses tanpa login.",
+      "Mendesain dan mengimplementasikan UI dengan fokus pada kemudahan penggunaan dan aksesibilitas informasi, termasuk komponen reusable yang dibuat dari nol seperti tabel data dan modal.",
+      "Mengatasi bug kritis saat layanan backend tidak responsif akibat proses loading media yang tidak selesai, melalui lazy loading gambar dan penonaktifan autoplay video.",
+      "Mengimplementasikan autentikasi berbasis JWT guna meningkatkan keamanan akses pada panel administrasi.",
+    ],
+    responsibilities: [
+      "Pengembangan Frontend",
+      "UI/UX Desain",
+      "Integrasi REST API & Autentikasi JWT",
+      "Optimisasi Performa",
+      "Pengujian & Debugging",
+    ],
+  },
+  {
+    id: 6,
+    title: "Dashboard IGD",
+    company: "RS. Panti Rapih",
+    role: "Front-End Website Developer",
+    description:
+      "Website dashboard untuk mendukung operasional layanan Instalasi Gawat Darurat (IGD) rumah sakit.",
+    technologies: ["React JS", "Tailwind CSS", "TanStack Query"],
+    category: "Healthcare",
+    image: "",
+    status: "Production",
+    featured: false,
+    confidential: true,
+    contribution: [
+      "Merancang UI/UX dan membangun website dashboard IGD dari desain awal hingga siap digunakan.",
+      "Mengimplementasikan antarmuka menggunakan React JS dan Tailwind CSS.",
+      "Mengelola pengambilan dan sinkronisasi data dari API menggunakan TanStack Query.",
     ],
     responsibilities: [
       "Pengembangan Frontend",
       "UI/UX Desain",
       "Integrasi REST API",
-      "Integrasi Autentikasi JWT",
-      "Optimisasi Performa",
-      "Pengujian & Debugging"
-    ]
+    ],
+  },
+  {
+    id: 7,
+    title: "Website Antrian Poli",
+    company: "RS. Panti Rapih",
+    role: "Front-End Website Developer",
+    description:
+      "Website antrian poliklinik untuk mendukung pengelolaan antrian pasien di rumah sakit.",
+    technologies: ["React JS", "Tailwind CSS", "TanStack Query"],
+    category: "Healthcare",
+    image: "",
+    status: "Production",
+    featured: false,
+    confidential: true,
+    contribution: [
+      "Merancang UI/UX dan membangun website antrian poli dari desain awal hingga siap digunakan.",
+      "Mengimplementasikan antarmuka menggunakan React JS dan Tailwind CSS.",
+      "Mengelola pengambilan dan sinkronisasi data dari API menggunakan TanStack Query.",
+    ],
+    responsibilities: [
+      "Pengembangan Frontend",
+      "UI/UX Desain",
+      "Integrasi REST API",
+    ],
   },
   {
     id: 4,
@@ -74,50 +116,49 @@ export const projectsData: Projects[] = [
     company: "GKJ Pakem",
     role: "Front-End Web Developer (Freelance)",
     description:
-      "Sistem pengelolaan data jemaat dan kegiatan gereja berbasis web.",
+      "Sistem pengelolaan data jemaat dan kegiatan gereja berbasis web, dilengkapi halaman publik untuk data master warga.",
     technologies: [
       "React JS",
       "Tailwind CSS",
       "Axios",
       "TanStack Query",
-      "JWT"
+      "JWT",
     ],
     category: "Organization",
-    image: "/images/projects/church-management.webp",
+    image: "",
     status: "Production",
     featured: false,
     confidential: true,
     contribution: [
-      "Membangun website manajemen jemaat untuk menyediakan informasi jemaat bagi pengguna.",
-      "Mendesain dan mengimplementasikan UI responsif dengan fokus pada kemudahan penggunaan dan aksesibilitas informasi.",
-      "mengimplementasikan autentikasi berbasis JWT guna meningkatkan keamanan.",
-      "Mengembangkan komponen reusable yang mempercepat pengembangan dan menjaga konsistensi antarmuka aplikasi."
+      "Membangun website manajemen jemaat yang menggantikan pencatatan manual di kertas menjadi digital.",
+      "Mengimplementasikan desain menjadi UI responsif dengan fokus pada kemudahan penggunaan dan aksesibilitas informasi.",
+      "Mengimplementasikan autentikasi berbasis JWT guna meningkatkan keamanan.",
+      "Mengembangkan komponen reusable yang mempercepat pengembangan dan menjaga konsistensi antarmuka aplikasi.",
+      "Mengadaptasi tampilan ke versi mobile dan tablet berdasarkan desain desktop, serta membangun halaman publik data master warga tanpa login.",
     ],
     responsibilities: [
       "Pengembangan Frontend",
-      "UI/UX Desain",
+      "UI Responsif (Mobile & Tablet)",
       "Integrasi REST API",
       "Integrasi Autentikasi JWT",
-      "Optimisasi Performa",
-      "Pengujian & Debugging"
-    ]
+      "Pengujian & Debugging",
+    ],
   },
   {
     id: 5,
     title: "SIMES - Sistem Manajemen Sekolah",
     company: "ZenBytes",
     role: "Front-End Web Developer (Freelance)",
-    description:
-      "Sistem manajemen aktivitas sekolah berbasis web.",
+    description: "Sistem manajemen aktivitas sekolah berbasis web.",
     technologies: [
       "React JS",
       "TypeScript",
       "Tailwind CSS",
       "Ant Design",
-      "JWT"
+      "JWT",
     ],
     category: "Education",
-    image: "/images/projects/simes.webp",
+    image: "",
     status: "Production",
     featured: true,
     confidential: true,
@@ -129,8 +170,33 @@ export const projectsData: Projects[] = [
     responsibilities: [
       "Pengembangan Frontend",
       "Integrasi REST API",
+      "Integrasi Autentikasi JWT",
       "Optimisasi Performa",
-      "Pengujian & Debugging"
-    ]
+      "Pengujian & Debugging",
+    ],
+  },
+  {
+    id: 8,
+    title: "Sistem Informasi Manajemen Perpustakaan",
+    company: "ZenBytes",
+    role: "Front-End Web Developer (Freelance)",
+    description:
+      "Sistem informasi manajemen perpustakaan berbasis web untuk mengelola data anggota, penerbit, buku, dan salinan buku.",
+    technologies: ["Next JS", "Shadcn/UI", "Tailwind CSS", "TanStack Query"],
+    category: "Education",
+    image: "",
+    status: "Production",
+    featured: false,
+    confidential: true,
+    contribution: [
+      "Mengembangkan fitur CRUD untuk modul Master Member, Master Penerbit, Master Buku, dan Master Salinan Buku.",
+      "Mengimplementasikan desain seluruh fitur menjadi UI yang responsif dan reusable menggunakan shadcn/ui dan Tailwind CSS.",
+      "Mengelola server state dan pengambilan data menggunakan TanStack Query.",
+    ],
+    responsibilities: [
+      "Pengembangan Frontend",
+      "Implementasi Desain UI",
+      "Integrasi REST API",
+    ],
   },
 ];

@@ -6,7 +6,7 @@ const techColors: Record<string, string> = {
   "vue js": "bg-emerald-100 text-emerald-800 border border-emerald-300",
   "laravel": "bg-red-100 text-red-800 border border-red-300",
   "mysql": "bg-cyan-100 text-cyan-800 border border-cyan-300",
-  "next js": "bg-gray-100 text-gray-800 border border-gray-300",
+  "next js": "bg-gray-800 text-white border border-gray-950",
   "tailwind css": "bg-sky-100 text-sky-800 border border-sky-300",
   "tanstack query": "bg-amber-200 text-amber-800 border border-amber-400",
   "axios": "bg-violet-200 text-violet-800 border border-violet-400",
